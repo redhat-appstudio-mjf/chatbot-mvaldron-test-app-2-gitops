@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: chatbot-mvaldron-test-app-2-model-config
+data:
+  MODEL_ENDPOINT: ""
+  MODEL_NAME: "granite-31-8b-lab-v1-140-version-1"
